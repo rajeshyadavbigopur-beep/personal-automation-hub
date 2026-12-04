@@ -47,3 +47,5 @@ timestamp_utc,date_ist,metal,symbol,currency,spot_per_troy_oz_inr,spot_per_gram_
 2026-12-02T05:40:55+00:00,2026-12-02,Gold 24K spot benchmark,XAU,INR,334871.9179,10766.3741,2026-12-02T05:40:44Z,Gold-API.com live spot API
 2026-12-03T05:50:38+00:00,2026-12-03,Silver spot benchmark,XAG,INR,4221.6547,135.7293,2026-12-03T05:50:16Z,Gold-API.com live spot API
 2026-12-03T05:50:38+00:00,2026-12-03,Gold 24K spot benchmark,XAU,INR,340426.063,10944.9439,2026-12-03T05:50:16Z,Gold-API.com live spot API
+2026-12-04T04:46:46+00:00,2026-12-04,Silver spot benchmark,XAG,INR,4137.14,133.012,2026-12-04T04:46:43Z,Gold-API.com live spot API
+2026-12-04T04:46:46+00:00,2026-12-04,Gold 24K spot benchmark,XAU,INR,342989.4402,11027.3583,2026-12-04T04:46:44Z,Gold-API.com live spot API
